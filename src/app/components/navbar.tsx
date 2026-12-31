@@ -23,13 +23,13 @@ export function Navbar() {
     <>
       {/* Floating Nav Items */}
       <div 
-        className="fixed left-1/2 -translate-x-1/2 z-50 transition-all duration-300 top-[16px]"
+        className="absolute md:fixed left-1/2 -translate-x-1/2 z-50 transition-all duration-300 top-[76px] md:top-[16px]"
         style={{ opacity: scrolled ? 1 : 0.9 }}
       >
-        <div className="backdrop-blur-[15px] bg-[rgba(255,255,255,0.4)] flex font-['Gesta:Light',sans-serif] gap-[27px] items-center px-[24px] py-[20px] rounded-[100px] text-[14px] text-black shadow-sm">
+        <div className="backdrop-blur-[15px] bg-[rgba(255,255,255,0.4)] flex font-['Gesta:Light',sans-serif] gap-[16px] md:gap-[27px] items-center px-[16px] md:px-[24px] py-[12px] md:py-[20px] whitespace-nowrap rounded-[100px] text-[14px] text-black shadow-sm">
           <button onClick={() => scrollToSection('hero')} className="hover:opacity-60 transition-opacity">About</button>
           <button onClick={() => scrollToSection('features')} className="hover:opacity-60 transition-opacity">Features</button>
-          <a href="https://app.ouest.travel" target="_blank" rel="noopener noreferrer" className="hover:opacity-60 transition-opacity">Sign-Up</a>
+          <a href="https://apps.apple.com/app/id6759875932" target="_blank" rel="noopener noreferrer" className="hover:opacity-60 transition-opacity">Get the app</a>
           <button onClick={() => scrollToSection('contact')} className="hover:opacity-60 transition-opacity">Contact</button>
         </div>
       </div>
@@ -39,8 +39,8 @@ export function Navbar() {
         <div className="font-['Bernino_Sans:Semibold',sans-serif] text-[30px] text-black tracking-[-1.5px]">
           Ouest
         </div>
-        <GradientButton href="https://app.ouest.travel">
-          Join Beta
+        <GradientButton href="https://apps.apple.com/app/id6759875932">
+          Get the app
           <span className="ml-1">↗</span>
         </GradientButton>
       </nav>

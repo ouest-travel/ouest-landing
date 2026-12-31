@@ -22,7 +22,7 @@ export function Roadmap() {
       <div className="border-t border-[#e9e9e9] pt-[80px] flex flex-col gap-[80px]">
         <div className="flex justify-between items-start">
           <h2 className="font-['Bernino_Sans:Semibold',sans-serif] text-[60px] tracking-[-1.8px]">The Plan</h2>
-          <GradientButton href="https://app.ouest.travel">Join Beta</GradientButton>
+          <GradientButton href="https://apps.apple.com/app/id6759875932">Get the app</GradientButton>
         </div>
         
         <p className="font-['Gesta:Light',sans-serif] text-[24px] text-[#6f6f6f] max-w-[1200px]">

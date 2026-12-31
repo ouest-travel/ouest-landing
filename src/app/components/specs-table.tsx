@@ -28,7 +28,7 @@ export function SpecificationsTable() {
         <p className="font-['Gesta:Light',sans-serif] text-[15px] text-[#6f6f6f] max-w-[600px]">
           We have what you need to facilitate a memorable experience. Be the first to hear about our alpha launch and new features.
         </p>
-        <GradientButton href="https://app.ouest.travel">Sign Up</GradientButton>
+        <GradientButton href="https://apps.apple.com/app/id6759875932">Get the app</GradientButton>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-0 border border-[#e9e9e9] rounded-[20px] overflow-hidden shadow-[0px_2px_8px_0px_rgba(0,0,0,0.08)] bg-white">

@@ -6,7 +6,7 @@ export function Hero() {
   return (
     <section id="hero" className="h-[874px] max-w-[1500px] overflow-clip relative w-full mx-auto px-[40px]">
       <div className="absolute top-0 left-0 right-0 z-10 text-center pointer-events-none">
-        <h1 className="font-['Bernino_Sans:Semibold',sans-serif] leading-[0.9] text-[160px] tracking-[-6.8px] whitespace-pre-wrap">
+        <h1 className="font-['Bernino_Sans:Semibold',sans-serif] leading-[0.9] text-[80px] md:text-[160px] tracking-[-3.4px] md:tracking-[-6.8px] whitespace-pre-wrap">
           <GradientText>Simplify, Trip & Track.</GradientText>
         </h1>
       </div>
