@@ -23,7 +23,7 @@ export function CTA() {
         <p className="font-['Gesta:Light',sans-serif] text-[15px] text-[#6f6f6f] max-w-[600px]">
           We’re building Ouest together with travellers like you. Have questions, ideas, or just want to say hi?
         </p>
-        <GradientButton href="https://app.ouest.travel">Join Beta <span className="ml-1">↗</span></GradientButton>
+        <GradientButton href="https://apps.apple.com/app/id6759875932">Get the app <span className="ml-1">↗</span></GradientButton>
       </div>
     </section>
   );

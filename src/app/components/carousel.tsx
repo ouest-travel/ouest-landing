@@ -103,7 +103,7 @@ export function FeaturesCarousel() {
           </AnimatePresence>
 
           <div className="flex justify-center lg:justify-start mt-8">
-            <GradientButton href="https://app.ouest.travel">Join Beta</GradientButton>
+            <GradientButton href="https://apps.apple.com/app/id6759875932">Get the app</GradientButton>
           </div>
         </div>
 
